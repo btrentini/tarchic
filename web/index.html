@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tarchic Theme Builder</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar" aria-label="Theme controls">
+        <div class="brand-block">
+          <h1>Tarchic</h1>
+          <p>Camera-ready palette and theme builder</p>
+        </div>
+
+        <section class="control-section">
+          <h2>Seeds</h2>
+          <div id="seedControls" class="seed-controls"></div>
+          <button id="addSeed" class="command" type="button">Add Seed</button>
+        </section>
+
+        <section class="control-section">
+          <h2>Palette</h2>
+          <div class="segmented" role="tablist" aria-label="Palette mode">
+            <button class="segment active" data-mode="categorical" type="button">Categorical</button>
+            <button class="segment" data-mode="analogous" type="button">Analogous</button>
+            <button class="segment" data-mode="complementary" type="button">Complement</button>
+            <button class="segment" data-mode="triadic" type="button">Triadic</button>
+            <button class="segment" data-mode="continuous" type="button">Scale</button>
+          </div>
+        </section>
+
+        <section class="control-section">
+          <h2>Figure Style</h2>
+          <label class="field">
+            <span>Theme name</span>
+            <input id="themeName" type="text" value="tarchic_default">
+          </label>
+          <label class="check-row">
+            <input id="titles" type="checkbox">
+            <span>Allow chart titles</span>
+          </label>
+          <label class="field">
+            <span>Axis padding</span>
+            <input id="padding" type="range" min="0" max="0.08" step="0.005" value="0.025">
+          </label>
+          <label class="field">
+            <span>Grid strength</span>
+            <input id="gridAlpha" type="range" min="0.2" max="1" step="0.05" value="0.82">
+          </label>
+        </section>
+
+        <section class="control-section actions">
+          <button id="copyJson" class="command" type="button">Copy JSON</button>
+          <button id="downloadJson" class="command primary" type="button">Download JSON</button>
+        </section>
+      </aside>
+
+      <section class="workspace">
+        <div class="preview-toolbar">
+          <div>
+            <h2>Preview</h2>
+            <p id="modeLabel">Categorical palette</p>
+          </div>
+          <div class="venue-tabs" aria-label="Venue preview">
+            <button class="venue active" data-venue="neurips26" type="button">NeurIPS</button>
+            <button class="venue" data-venue="iclr26" type="button">ICLR</button>
+            <button class="venue" data-venue="icml26" type="button">ICML</button>
+          </div>
+        </div>
+
+        <div id="paletteStrip" class="palette-strip" aria-label="Generated colors"></div>
+
+        <div class="plot-surface">
+          <canvas id="plotCanvas" width="960" height="560" aria-label="Figure preview"></canvas>
+        </div>
+
+        <section class="json-panel" aria-label="Theme JSON">
+          <h2>Theme JSON</h2>
+          <pre id="jsonOutput"></pre>
+        </section>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

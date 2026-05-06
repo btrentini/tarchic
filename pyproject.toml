@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tarchic"
+version = "0.1.0"
+description = "Camera-ready scientific plotting with venue presets and color-theory themes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Tarchic contributors" }]
+dependencies = [
+  "matplotlib>=3.8",
+  "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+pandas = ["pandas>=2"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+notebook = [
+  "ipykernel>=6.29",
+  "nbclient>=0.10",
+  "nbformat>=5.10",
+]
+
+[project.scripts]
+tarchic = "tarchic.cli:main"
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+[tool.setuptools]
+license-files = ["LICENSE", "third_party/licenses/*"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

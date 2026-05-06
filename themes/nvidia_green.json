@@ -1,0 +1,48 @@
+{
+  "name": "NVIDIA Green",
+  "description": "Scientific plotting theme centered on NVIDIA green (#76b900), with dark graphite neutrals, analogous yellow-green/emerald colors, and violet-magenta complements for contrast.",
+  "seed_colors": ["#76b900", "#1a1f16", "#5f7f00", "#00a36c", "#8b3dff", "#c8327a", "#6b7280"],
+  "palette": {
+    "seed": ["#76b900", "#1a1f16", "#5f7f00", "#00a36c", "#8b3dff", "#c8327a", "#6b7280"],
+    "brand": {
+      "nvidia_green": "#76b900",
+      "graphite_black": "#1a1f16",
+      "cool_gray": "#6b7280",
+      "paper_gray": "#d7dccf",
+      "white": "#ffffff"
+    },
+    "analogous": {
+      "nvidia_green": ["#5f7f00", "#76b900", "#9bdc28"],
+      "yellow_green": ["#a3c614", "#c7d400", "#e0e84a"],
+      "emerald": ["#00a36c", "#29c987", "#72e3ad"],
+      "deep_green": ["#163b16", "#285c19", "#447f1e"],
+      "neutral_graphite": ["#1a1f16", "#3d4637", "#6b7280"]
+    },
+    "complementary": {
+      "nvidia_green": ["#8b3dff", "#6d28d9", "#c8327a"],
+      "yellow_green": ["#3546d4", "#4759f0", "#7c3aed"],
+      "emerald": ["#c8327a", "#e84c8a", "#ff8ab3"],
+      "graphite": ["#76b900", "#00a36c", "#c7d400"]
+    },
+    "categorical": ["#76b900", "#1a1f16", "#8b3dff", "#00a36c", "#c8327a", "#5f7f00", "#2f6f5e", "#6b7280", "#c7d400", "#3546d4", "#9bdc28", "#ff8ab3"],
+    "continuous": ["#1a1f16", "#163b16", "#285c19", "#5f7f00", "#76b900", "#9bdc28", "#d7dccf", "#ff8ab3", "#c8327a", "#6d28d9"]
+  },
+  "style": {
+    "background": "#ffffff",
+    "foreground": "#1a1f16",
+    "grid_color": "#d7dccf",
+    "grid_alpha": 0.88,
+    "grid_linewidth_pt": 0.62,
+    "grid_linestyle": "dotted",
+    "axis_label_size_pt": 11,
+    "tick_label_size_pt": 9,
+    "legend_size_pt": 7.2,
+    "line_width_pt": 1.45,
+    "marker_size_pt": 4,
+    "spine_linewidth_pt": 0.85,
+    "spine_offset_pt": 1,
+    "data_margin": 0.025,
+    "titles": false,
+    "font_family": "STIXGeneral"
+  }
+}

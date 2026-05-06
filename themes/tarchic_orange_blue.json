@@ -1,0 +1,27 @@
+{
+  "name": "tarchic_orange_blue",
+  "seed_colors": ["#1f5f9f", "#d8741f", "#6aa3d8"],
+  "palette": {
+    "seed": ["#1f5f9f", "#d8741f", "#6aa3d8"],
+    "categorical": ["#1f5f9f", "#d8741f", "#3f7fb8", "#b95718", "#6aa3d8", "#f0a35a", "#17476f", "#8f3f12", "#9ec3e6", "#f4c18b"],
+    "continuous": ["#17476f", "#1f5f9f", "#3f7fb8", "#6aa3d8", "#b7d3ed", "#f4c18b", "#f0a35a", "#d8741f", "#8f3f12"]
+  },
+  "style": {
+    "background": "#ffffff",
+    "foreground": "#24272c",
+    "grid_color": "#b9c0c9",
+    "grid_alpha": 0.92,
+    "grid_linewidth_pt": 0.72,
+    "grid_linestyle": "dashed",
+    "axis_label_size_pt": 11,
+    "tick_label_size_pt": 9,
+    "legend_size_pt": 7.2,
+    "line_width_pt": 1.65,
+    "marker_size_pt": 3.8,
+    "spine_linewidth_pt": 0.9,
+    "spine_offset_pt": 1,
+    "data_margin": 0.025,
+    "titles": false,
+    "font_family": "STIXGeneral"
+  }
+}

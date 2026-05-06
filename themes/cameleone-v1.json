@@ -1,0 +1,27 @@
+{
+  "name": "cameleone-v1",
+  "description": "Cameleone v1 theme built from the supplied sky blue, cyan-blue, near-black, and orange color set.",
+  "seed_colors": ["#0ea5e9", "#2a9fd0", "#1e1e1e", "#f97316", "#21a1d8"],
+  "palette": {
+    "seed": ["#0ea5e9", "#2a9fd0", "#1e1e1e", "#f97316", "#21a1d8"],
+    "categorical": ["#0ea5e9", "#f97316", "#1e1e1e", "#2a9fd0", "#21a1d8", "#0369a1", "#fb923c", "#075985", "#38bdf8", "#7c2d12"],
+    "continuous": ["#1e1e1e", "#075985", "#2a9fd0", "#0ea5e9", "#e0f2fe", "#fed7aa", "#f97316", "#c2410c", "#7c2d12"]
+  },
+  "style": {
+    "background": "#ffffff",
+    "foreground": "#1e1e1e",
+    "grid_color": "#d1d5db",
+    "grid_alpha": 0.82,
+    "grid_linewidth_pt": 0.55,
+    "grid_linestyle": "dotted",
+    "axis_label_size_pt": 11,
+    "tick_label_size_pt": 9,
+    "legend_size_pt": 7.2,
+    "line_width_pt": 1.35,
+    "marker_size_pt": 4,
+    "spine_linewidth_pt": 0.8,
+    "spine_offset_pt": 1,
+    "data_margin": 0.025,
+    "titles": false
+  }
+}

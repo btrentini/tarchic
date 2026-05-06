@@ -1,0 +1,84 @@
+{
+  "name": "tarchic_default",
+  "description": "General Tarchic default derived from the vendored ICLR, NeurIPS, and ICML 2025/2026 style files: compact 10 pt paper typography, fixed 3 inch figure height, restrained print-safe gridlines, and muted teal/rose tones for categorical and continuous encodings.",
+  "seed_colors": ["#00846e", "#b45877", "#00a2b8", "#8f4f63", "#2f4858", "#6b7280"],
+  "palette": {
+    "seed": ["#00846e", "#b45877", "#00a2b8", "#8f4f63", "#2f4858", "#6b7280"],
+    "brand": {
+      "teal": "#00846e",
+      "rose": "#b45877",
+      "cyan_teal": "#00a2b8",
+      "dusty_rose": "#8f4f63",
+      "deep_slate": "#2f4858",
+      "gray": "#6b7280"
+    },
+    "analogous": {
+      "teal": ["#006d77", "#00846e", "#159957"],
+      "rose": ["#b5695a", "#b45877", "#b55aa6"],
+      "cyan_teal": ["#008b96", "#00a2b8", "#00c2cc"],
+      "dusty_rose": ["#8f4f63", "#a65f75", "#c17a8c"]
+    },
+    "complementary": {
+      "teal": "#840016",
+      "rose": "#5ab596",
+      "cyan_teal": "#b81600",
+      "dusty_rose": "#4f8f7b"
+    },
+    "venue_analysis": {
+      "sources": [
+        "sty/iclr25/ICLR 2025 Template/iclr2025_conference.sty",
+        "sty/iclr26/iclr2026/iclr2026_conference.sty",
+        "sty/neurips25/Styles/neurips_2025.sty",
+        "sty/neurips26/neurips_2026.sty",
+        "sty/icml25/icml2025/icml2025.sty",
+        "sty/icml26/icml2026.sty"
+      ],
+      "common": {
+        "paper": "letter",
+        "body_font_pt": 10,
+        "leading_pt": 11,
+        "text_height_in": 9,
+        "caption_font_pt": 9,
+        "preferred_plot_title": false
+      },
+      "single_column_venues": {
+        "families": ["ICLR", "NeurIPS"],
+        "column_width_in": 5.5,
+        "full_width_in": 5.5
+      },
+      "two_column_venues": {
+        "families": ["ICML"],
+        "column_width_in": 3.25,
+        "full_width_in": 6.75
+      },
+      "style_decisions": {
+        "axis_labels": "match paper body size",
+        "ticks": "smaller than body text for dense figures",
+        "legend": "smaller than ticks and placed in its own layout band",
+        "grid": "light gray dashed lines for print-safe alignment without competing with data",
+        "font_family": "STIXGeneral as a Times-like Matplotlib default"
+      }
+    },
+    "categorical": ["#00846e", "#b45877", "#00a2b8", "#8f4f63", "#2f4858", "#d4869a", "#006d77", "#6b7280", "#b8a6b4", "#159957", "#734d87", "#cf3f4d"],
+    "continuous": ["#004d4a", "#006d77", "#00846e", "#00a2b8", "#d9f0ef", "#f2d9e1", "#d4869a", "#b45877", "#8f4f63", "#57283a"]
+  },
+  "style": {
+    "background": "#ffffff",
+    "foreground": "#24272c",
+    "grid_color": "#c7cdd4",
+    "grid_alpha": 0.82,
+    "grid_linewidth_pt": 0.55,
+    "grid_linestyle": "dashed",
+    "axis_label_size_pt": 10,
+    "tick_label_size_pt": 8,
+    "legend_size_pt": 7,
+    "title_size_pt": 10,
+    "line_width_pt": 1.4,
+    "marker_size_pt": 3.7,
+    "spine_linewidth_pt": 0.8,
+    "spine_offset_pt": 1,
+    "data_margin": 0.025,
+    "titles": false,
+    "font_family": "STIXGeneral"
+  }
+}

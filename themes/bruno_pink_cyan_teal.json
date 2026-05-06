@@ -1,0 +1,51 @@
+{
+  "name": "bruno_pink_cyan_teal",
+  "description": "Muted Rose Royal/cyan/teal scientific palette with Oxford University blue, neutral gray, and NVIDIA green support colors plus analogous and complementary families.",
+  "seed_colors": ["#b45877", "#00c2cc", "#00846e", "#002147", "#6b7280", "#76b900"],
+  "palette": {
+    "seed": ["#b45877", "#00c2cc", "#00846e", "#002147", "#6b7280", "#76b900"],
+    "brand": {
+      "pink": "#b45877",
+      "cyan": "#00c2cc",
+      "teal": "#00846e",
+      "oxford_university_blue": "#002147",
+      "gray": "#6b7280",
+      "nvidia_green": "#76b900"
+    },
+    "analogous": {
+      "pink": ["#b5695a", "#b45877", "#b55aa6"],
+      "cyan": ["#00a8ff", "#00c2cc", "#00c98c"],
+      "teal": ["#006d77", "#00846e", "#159957"],
+      "oxford_university_blue": ["#001a5c", "#002147", "#003d5c"],
+      "gray": ["#475569", "#6b7280", "#8a817c"],
+      "nvidia_green": ["#a6c900", "#76b900", "#35b900"]
+    },
+    "complementary": {
+      "pink": "#5ab596",
+      "cyan": "#cc0a00",
+      "teal": "#840016",
+      "oxford_university_blue": "#472600",
+      "gray": "#80796b",
+      "nvidia_green": "#4300b9"
+    },
+    "categorical": ["#b45877", "#00846e", "#00c2cc", "#002147", "#76b900", "#6b7280", "#b55aa6", "#00a8ff", "#b5695a", "#4300b9"],
+    "continuous": ["#002147", "#174b7a", "#00a8ff", "#00c2cc", "#e8f7f7", "#d9a7ba", "#b45877", "#8f3e5a", "#57283a"]
+  },
+  "style": {
+    "background": "#ffffff",
+    "foreground": "#002147",
+    "grid_color": "#cbd5e1",
+    "grid_alpha": 0.82,
+    "grid_linewidth_pt": 0.55,
+    "grid_linestyle": "dotted",
+    "axis_label_size_pt": 11,
+    "tick_label_size_pt": 9,
+    "legend_size_pt": 7.2,
+    "line_width_pt": 1.35,
+    "marker_size_pt": 4,
+    "spine_linewidth_pt": 0.8,
+    "spine_offset_pt": 1,
+    "data_margin": 0.025,
+    "titles": false
+  }
+}
